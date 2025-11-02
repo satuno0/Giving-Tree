@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Giving Tree</title>
+    <script>
+        function removeSelectedItem() {
+            var select = document.getElementById("itemSelect");
+            var selectedIndex = select.selectedIndex;
+            if (selectedIndex !== -1) {
+                select.remove(selectedIndex);
+                alert("Thank you for selecting an item to donate!");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>The Giving Tree Donation Form</h1>
+    <form onsubmit="removeSelectedItem(); return false;">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="itemSelect">Select an item to donate:</label><br>
+        <select id="itemSelect" name="item" required>
+            <option value="Spiderman Toy">Spiderman Toy</option>
+            <option value="Batman Toy">Batman Toy</option>
+            <option value="Doll House">Doll House</option>
+            <option value="Lego Set">Lego Set</option>
+            <option value="Board Game">Board Game</option>
+        </select><br><br>
+
+        <input type="submit" value="Donate">
+    </form>
+</body>
+</html>
